@@ -210,9 +210,11 @@ export default function Cart() {
               </span>
             </div>
 
-            <button className="bg-pink-600 py-2 px-3 flex justify-center w-full rounded text-white">
-              Proceed To Checkout
-            </button>
+            <Link to={"/checkout"} className="text-decoration-none">
+              <button className="bg-pink-600 py-2 px-3 flex justify-center w-full rounded text-white">
+                Proceed To Checkout
+              </button>
+            </Link>
           </div>
         </div>
       )}

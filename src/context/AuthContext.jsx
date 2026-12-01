@@ -32,13 +32,6 @@ export default function AuthContext({ children }) {
     }
   }
 
-  useEffect(() => {
-    const savedCart = JSON.parse(localStorage.getItem("cart"));
-    if (savedCart) {
-      setCart(savedCart);
-    }
-  }, []);
-
   const removeFromCart = (id) => {
     const remove = cart.filter((item) => item.id !== id);
     setCart(remove);
@@ -74,6 +67,13 @@ export default function AuthContext({ children }) {
     setCart(qtyLoopTwo);
     localStorage.setItem("cart", JSON.stringify(qtyLoopTwo));
   };
+
+  useEffect(() => {
+    const savedCart = JSON.parse(localStorage.getItem("cart"));
+    if (savedCart) {
+      setCart(savedCart);
+    }
+  }, []);
 
   const wishListProducts = (productsWishlist) => {
     if (!token) {
@@ -124,7 +124,7 @@ export default function AuthContext({ children }) {
             qtyDecrease,
             wishListProducts,
             wishlist,
-            clearWishlist
+            clearWishlist,
           }}
         >
           {children}

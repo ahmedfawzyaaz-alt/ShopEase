@@ -11,8 +11,8 @@ import ProtectRegister from "./src/components/protectRegister/ProtectRegister";
 import ProtectLogin from "./src/components/protectLogin/ProtectLogin";
 import Cart from "./src/pages/cart/Cart";
 import Wishlist from "./src/pages/wishlist/Wishlist";
-import Profile from "./src/pages/profile/Profile";
 import SingleProduct from "./src/pages/singleProduct/SingleProduct";
+import CheckOut from "./src/pages/cheackout/CheckOut";
 
 const router = createBrowserRouter([
   {
@@ -45,12 +45,12 @@ const router = createBrowserRouter([
         element: <Wishlist />,
       },
       {
-        path: "/profile",
-        element: <Profile />,
-      },
-      {
         path: "/single-product/:id",
         element: <SingleProduct />,
+      },
+      {
+        path: "/checkout",
+        element: <CheckOut />,
       },
       {
         path: "/login",

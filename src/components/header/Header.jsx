@@ -72,7 +72,7 @@ export default function Header({ search, setSearch }) {
                 <p
                   className={`font-bold m-0 py-1 px-3 rounded transition-colors duration-300 ease-in-out ${
                     location.pathname === "/contact"
-                      ? "bg-pink-600 text-white"                                      
+                      ? "bg-pink-600 text-white"
                       : "bg-white text-black"
                   }`}
                 >
@@ -95,11 +95,9 @@ export default function Header({ search, setSearch }) {
                 <div className="flex flex-col md:flex-row items-center">
                   <div className="flex items-center gap-2 justify-center my-4 md:my-0 ml-7 lg:ml-0">
                     <div>
-                      <Link to={"/profile"} className="text-decoration-none">
-                        <span className="py-2 px-3 rounded-full bg-pink-200 text-pink-700">
-                          {userData?.first_name?.charAt(0).toUpperCase()}
-                        </span>
-                      </Link>
+                      <span className="py-2 px-3 rounded-full bg-pink-200 text-pink-700">
+                        {userData?.first_name?.charAt(0).toUpperCase()}
+                      </span>
                     </div>
                     <div className="mx-2">
                       <p className="m-0 font-semibold">
