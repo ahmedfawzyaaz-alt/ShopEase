@@ -1,7 +1,7 @@
 import { createContext, useEffect, useState } from "react";
 import Cookies from "js-cookie";
 import { toast } from "sonner";
-
+import { supabaseUrl, supabaseKey } from "../supabase";
 export const Authutication = createContext();
 
 export default function AuthContext({ children }) {
